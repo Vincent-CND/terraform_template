@@ -1,6 +1,7 @@
 provider "aws" {
-  region = "ap-southeast-1"
-  profile = ".aws"
+  region                   = "ap-southeast-1"
+  profile                  = "default"
+  shared_credentials_files = ["${path.module}/.aws/credentials"]
 }
 
 terraform {

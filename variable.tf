@@ -8,3 +8,4 @@ module "var" {
     source = "./lab_var"
     lab_file = var.lab_file
 }
+
